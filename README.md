@@ -1,4 +1,5 @@
-# 🚀 Project Name
+# 🚀 REACT PROJECT
+
 
 A modern and responsive web application built using **React** and **Vite**. This project focuses on delivering a fast, user-friendly, and scalable interface with modern web development practices.
 
